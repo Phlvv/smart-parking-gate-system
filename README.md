@@ -39,3 +39,6 @@ Pengukuran pada Intel Core i5-8250U, RAM 16 GB, Windows 11, Python 3.14.
 - `deque.popleft()` sekitar 16.800 kali lebih cepat daripada `list.pop(0)`.
 
 Data lengkap ada di `benchmark_results.json` dan grafiknya di `benchmark_chart.png`.
+
+y
+
