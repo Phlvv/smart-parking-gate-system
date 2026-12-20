@@ -45,7 +45,7 @@
 | TC-39e | Rangkaian undo langkah 5: Undo Out (state dan invarian konsisten) | In A, Out A, In A, Undo, Undo | (['TKT-000001'], {'TKT-000001': 'In'}, {'A': 'TKT-000001'}) | (['TKT-000001'], {'TKT-000001': 'In'}, {'A': 'TKT-000001'}) | PASS |
 | TC-40 | ID tiket berikutnya setelah rangkaian undo tetap unik (tidak memakai ulang TKT-000002) | gate_in("B") | 'TKT-000003' | 'TKT-000003' | PASS |
 | TC-41 | Undo hanya memulihkan state transaksi, bukan isi antrian | enqueue, process_gate_in, undo | (0, False) | (0, False) | PASS |
-| TC-42 | Undo bersifat LIFO: aksi terakhir dibatalkan lebih dulu | 3x gate_in; undo 1x | {'A', 'B'} | {'A', 'B'} | PASS |
+| TC-42 | Undo bersifat LIFO: aksi terakhir dibatalkan lebih dulu | 3x gate_in; undo 1x | {'B', 'A'} | {'B', 'A'} | PASS |
 | TC-43 | Urut menurut Entry Time menaik | 3 kendaraan acak urutan masuk | ['A', 'B', 'C'] | ['A', 'B', 'C'] | PASS |
 | TC-44 | Urut prioritas: VIP dulu, kronologis terjaga | R1,V1,R2,V2 | ['V1', 'V2', 'R1', 'R2'] | ['V1', 'V2', 'R1', 'R2'] | PASS |
 | TC-45 | Entry Time identik: urutan penerbitan tiket dipertahankan (stabil) | 4 kendaraan, now sama | ['R1', 'V1', 'R2', 'V2'] | ['R1', 'V1', 'R2', 'V2'] | PASS |
