@@ -1,7 +1,7 @@
-Waktu eksekusi : 2026-12-20T17:10:06
+Waktu eksekusi : 2026-12-20T17:15:36
 Python         : 3.14.7 (CPython)
 Sistem operasi : Windows-11-10.0.26300-SP0
-Git commit     : ba121e192a062a363120738ff761b3838a6f68bb
+Git commit     : a436e5390799e37bf6f0551d645d2521a54c4854
 Git status     : ADA PERUBAHAN BELUM DI-COMMIT
 Metode uji     : 40 (unittest)
 Kasus matriks  : 58 (lulus 58, gagal 0)

@@ -51,7 +51,7 @@ def main():
         f"Python         : {platform.python_version()} ({platform.python_implementation()})",
         f"Sistem operasi : {platform.platform()}",
         f"Git commit     : {git('rev-parse', 'HEAD')}",
-        f"Git status     : {'bersih' if not git('status', '--porcelain') else 'ADA PERUBAHAN BELUM DI-COMMIT'}",
+        f"Git status     : {'bersih (kode dan data benchmark)' if not git('status', '--porcelain', '--', '.', ':(exclude)tests_output', ':(exclude)analysis') else 'ADA PERUBAHAN BELUM DI-COMMIT'}",
         f"Metode uji     : {res.testsRun} (unittest)",
         f"Kasus matriks  : {len(recs)} (lulus {passed}, gagal {len(recs) - passed})",
         "-" * 70,
