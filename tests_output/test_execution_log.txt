@@ -1,0 +1,53 @@
+Waktu eksekusi : 2026-12-20T02:25:58
+Python         : 3.14.7 (CPython)
+Sistem operasi : Windows-11-10.0.26300-SP0
+Git commit     : 3bc2a0e77e34e7d27045d23c764136cb24476f74
+Git status     : ADA PERUBAHAN BELUM DI-COMMIT
+Metode uji     : 40 (unittest)
+Kasus matriks  : 58 (lulus 58, gagal 0)
+----------------------------------------------------------------------
+test_linear_search (test_system.TestAlgoritma.test_linear_search) ... ok
+test_merge_sort_sama_dengan_sorted (test_system.TestAlgoritma.test_merge_sort_sama_dengan_sorted) ... ok
+test_merge_sort_tepi (test_system.TestAlgoritma.test_merge_sort_tepi) ... ok
+test_gate_in_baru (test_system.TestGateIn.test_gate_in_baru) ... ok
+test_id_unik (test_system.TestGateIn.test_id_unik) ... ok
+test_jenis_tidak_valid (test_system.TestGateIn.test_jenis_tidak_valid) ... ok
+test_normalisasi_plat (test_system.TestGateIn.test_normalisasi_plat) ... ok
+test_plat_duplikat (test_system.TestGateIn.test_plat_duplikat) ... ok
+test_plat_kosong (test_system.TestGateIn.test_plat_kosong) ... ok
+test_prioritas_tidak_valid (test_system.TestGateIn.test_prioritas_tidak_valid) ... ok
+test_gate_out (test_system.TestGateOut.test_gate_out) ... ok
+test_gate_out_via_plat (test_system.TestGateOut.test_gate_out_via_plat) ... ok
+test_keluar_ganda (test_system.TestGateOut.test_keluar_ganda) ... ok
+test_masuk_kembali (test_system.TestGateOut.test_masuk_kembali) ... ok
+test_tidak_dikenal (test_system.TestGateOut.test_tidak_dikenal) ... ok
+test_lookup_plat (test_system.TestLookup.test_lookup_plat) ... ok
+test_lookup_ticket (test_system.TestLookup.test_lookup_ticket) ... ok
+test_sistem_kosong (test_system.TestLookup.test_sistem_kosong) ... ok
+test_tiket_tidak_dikenal (test_system.TestLookup.test_tiket_tidak_dikenal) ... ok
+test_antrian_keluar (test_system.TestQueue.test_antrian_keluar) ... ok
+test_antrian_keluar_kosong (test_system.TestQueue.test_antrian_keluar_kosong) ... ok
+test_antrian_masuk_kosong (test_system.TestQueue.test_antrian_masuk_kosong) ... ok
+test_duplikat_dalam_antrian (test_system.TestQueue.test_duplikat_dalam_antrian) ... ok
+test_enqueue_invalid (test_system.TestQueue.test_enqueue_invalid) ... ok
+test_fifo (test_system.TestQueue.test_fifo) ... ok
+test_hanya_aktif (test_system.TestSorting.test_hanya_aktif) ... ok
+test_key_identik_stabil (test_system.TestSorting.test_key_identik_stabil) ... ok
+test_kosong_dan_satu (test_system.TestSorting.test_kosong_dan_satu) ... ok
+test_menurut_entry (test_system.TestSorting.test_menurut_entry) ... ok
+test_prioritas_stabil (test_system.TestSorting.test_prioritas_stabil) ... ok
+test_batas_motor (test_system.TestTarif.test_batas_motor) ... ok
+test_gate_out_waktu_negatif_tidak_mengubah_state (test_system.TestTarif.test_gate_out_waktu_negatif_tidak_mengubah_state) ... ok
+test_mobil (test_system.TestTarif.test_mobil) ... ok
+test_negatif (test_system.TestTarif.test_negatif) ... ok
+test_rangkaian_undo (test_system.TestUndo.test_rangkaian_undo) ... ok
+test_undo_gate_in_id_tidak_dipakai_ulang (test_system.TestUndo.test_undo_gate_in_id_tidak_dipakai_ulang) ... ok
+test_undo_gate_out (test_system.TestUndo.test_undo_gate_out) ... ok
+test_undo_kosong (test_system.TestUndo.test_undo_kosong) ... ok
+test_undo_lifo (test_system.TestUndo.test_undo_lifo) ... ok
+test_undo_tidak_memulihkan_antrian (test_system.TestUndo.test_undo_tidak_memulihkan_antrian) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 0.005s
+
+OK

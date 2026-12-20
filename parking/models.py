@@ -26,16 +26,28 @@ class Vehicle:
 
 @dataclass(frozen=True)
 class Tariff:
-    """Tarif contoh (Rupiah). Ubah sesuai kebutuhan."""
+    """Tarif contoh (Rupiah). Ubah sesuai kebutuhan.
+
+    Kebijakan (berdasarkan durasi AKTUAL, bukan jam yang sudah dibulatkan):
+      jam   = max(1, ceil(detik / 3600))      -> jam yang ditagih (minimal 1 jam)
+      malam = floor(detik / 86400)            -> jumlah 24 jam penuh yang telah dilewati
+      biaya = jam * tarif_per_jam + malam * tarif_menginap
+    Durasi negatif (waktu keluar sebelum waktu masuk) ditolak dengan ValueError.
+    """
     hourly: tuple = (("Mobil", 5000), ("Motor", 2000))
     overnight: tuple = (("Mobil", 20000), ("Motor", 10000))
 
     def _get(self, table, vtype):
-        return dict(table)[vtype]
+        try:
+            return dict(table)[vtype]
+        except KeyError:
+            raise ValueError(f"Jenis kendaraan tidak dikenal: {vtype!r}") from None
 
     def compute(self, vtype: str, entry: datetime, exit_: datetime) -> int:
-        """Jam dibulatkan ke atas (min. 1 jam); tiap 24 jam penuh menambah tarif menginap. O(1)."""
-        seconds = max((exit_ - entry).total_seconds(), 0)
+        """O(1)."""
+        seconds = (exit_ - entry).total_seconds()
+        if seconds < 0:
+            raise ValueError("Waktu keluar lebih awal daripada waktu masuk")
         hours = max(1, ceil(seconds / 3600))
-        nights = hours // 24
+        nights = int(seconds // 86400)
         return hours * self._get(self.hourly, vtype) + nights * self._get(self.overnight, vtype)
